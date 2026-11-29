@@ -6,6 +6,8 @@ name: CI - รันชุดเทสต์
 on:
   workflow_dispatch:
   push :
+    branchs: [main]
+  pull request:
   # TODO (2) ชั่วโมงที่ 11 ขั้นที่ 1: เติม pull_request: ให้มันรันตอนเปิด PR
 
 jobs:
